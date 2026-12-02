@@ -5,7 +5,6 @@ Bean Street Coffee is a fictional chain with six café branches. Staff sell drin
 ## Created by:
 - Sigfreid Dalisay
 - Jakob Garcia
-- Ezekiel Guinto
 
 ## Setup process
 1. Open XAMPP (or download XAMPP if you don't have it already)
