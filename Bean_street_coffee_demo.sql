@@ -1,5 +1,3 @@
-PRAGMA foreign_keys = ON;
-
 -- SETUP: Create the six tables
 
 CREATE TABLE Branches (
