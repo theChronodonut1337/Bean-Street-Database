@@ -1,7 +1,11 @@
 # Bean Street Coffee Database (ver.1)
 
 Bean Street Coffee is a fictional chain with six café branches. Staff sell drinks and pastries in person. Each sale belongs to a branch and a cashier.
-Created by:
+
+## Created by:
+- Sigfreid Dalisay
+- Jakob Garcia
+- Ezekiel Guinto.
 
 ## Tables
 - Branches (branch_id INT PK; name VARCHAR(80); city VARCHAR(80); phone VARCHAR(20))
